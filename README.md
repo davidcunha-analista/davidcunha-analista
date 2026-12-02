@@ -4,8 +4,7 @@
 
 <br clear="both">
 
-<p data-importer="text" align="left">Oi, Me chamo David! Sou analista de dados, sou movido pela curiosidade, aprendizado rápido. paixão de dados veio pelo
-Moneyball: entendi que dados bem analisados vencem o achismo em qualquer mercado.</p>
+<p data-importer="text" align="left">Olá! Eu sou o David, Sou Analista de Dados e gosto de transformar números em informações que ajudam a entender problemas e tomar decisões melhores. Minha curiosidade por dados começou com Moneyball, que me mostrou como uma boa análise pode desafiar o achismo e mudar a forma de enxergar um negócio. Aqui compartilho meus projetos, análises e aprendizados na área de dados. .</p>
 
 ###
 
@@ -13,7 +12,7 @@ Moneyball: entendi que dados bem analisados vencem o achismo em qualquer mercado
 
 ###
 
-<p data-importer="text" align="left">💻 Explore meus projetos de dados no meu portfólio ...<br><br>🛠️ Ferramentas<br>• Ferramentas: SQL, Python<br>• Visualização: Power BI, Excel<br>• Database: MySQL<br><br>🗣️ Fala comigo<br>• www.linkedin.com/in/davidcunha-analista<br>• E-mail: david.agencia2021@gmail.com</p>
+<p data-importer="text" align="left">💻 Explore meus projetos de dados no meu portfólio ...<br><br>🛠️ Ferramentas<br>• Análise: SQL, Python, Excel<br>• Visualização: Power BI<br>• Banco de dados: MySQL<br><br>🗣️ Fala comigo<br>• www.linkedin.com/in/davidcunha-analista<br>• E-mail: david.agencia2021@gmail.com</p>
 
 ###
 
