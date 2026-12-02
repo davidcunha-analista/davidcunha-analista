@@ -12,7 +12,9 @@
 
 ###
 
-<p data-importer="text" align="left">📊 Explore meus projetos ...<br><br>🛠️ Ferramentas<br>• Análise: SQL, Python, Excel<br>• Visualização: Power BI<br>• Banco de dados: MySQL<br><br>🤝Vamos nos conectar?<br>• www.linkedin.com/in/davidcunha-analista<br>• E-mail: david.agencia2021@gmail.com</p>
+<p data-importer="text" align="left"><br><br>🛠️ Ferramentas<br>• Análise: SQL, Python, Excel<br>• Visualização: Power BI<br>• Banco de dados: MySQL<br><br>🤝Vamos nos conectar?<br>• www.linkedin.com/in/davidcunha-analista<br>• E-mail: david.agencia2021@gmail.com</p> 📂 Explore meus projetos de dados!
+
+Confira abaixo meus projetos de análise de dados, dashboards e soluções desenvolvidas com SQL, Python e outras ferramentas.
 
 ###
 
