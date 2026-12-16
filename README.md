@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="left">Olá! Seja bem-vindo ao meu perfil 👋</h1>
+<h1 data-importer="text" align="left">Olá! Seja bem-vindo(a) ao meu perfil 👋</h1>
 
 ###
 
