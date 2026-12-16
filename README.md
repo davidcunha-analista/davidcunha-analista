@@ -16,13 +16,9 @@ Confira abaixo meus projetos de análise de dados, dashboards e soluções desen
 <h2 data-importer="text" align="left"></h2>
 
 <div data-importer="techs" align="left">
-  <img src="(https://img.shields.io/badge/SQL-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)"  />
-  <img width="12" />
-  <img src="(https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)"  />
-  <img width="12" />
-  <img src="(https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)"  />
-  <img width="12" />
-  <img src="(https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)"  />
-</div>
+ ![SQL](https://img.shields.io/badge/SQL-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ###
