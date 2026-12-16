@@ -13,11 +13,7 @@
 
 Confira abaixo meus projetos de análise de dados, dashboards e soluções desenvolvidas com SQL, Python e outras ferramentas.
 
-###
-
 <h2 data-importer="text" align="left"></h2>
-
-###
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
